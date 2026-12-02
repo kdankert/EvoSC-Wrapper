@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "isRoot": true,
+  "tools": {
+    "slnsync": {
+      "version": "0.4.1",
+      "commands": [
+        "slnsync"
+      ],
+      "rollForward": false
+    }
+  }
+}

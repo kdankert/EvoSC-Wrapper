@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+/packages/
+/_ReSharper.Caches/
+TestResults/
+
+# IDE
+.vs/
+.idea/
+riderModule.iml
+*.DotSettings.user
+*.user
+
+# OS
+.DS_Store
+._*
+
+# Workspace siblings (cloned locally, never committed)
+/slnsync/
+/EvoSC-next/
+/ManiaTemplates/
+/GbxRemote.Net/

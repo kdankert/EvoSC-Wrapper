@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/EvoSC-next/" />
+  <Folder Name="/GbxRemote.Net/">
+    <Project Path="GbxRemote.Net/src/GbxRemote.Net.Tests/GbxRemote.Net.Tests.csproj" />
+    <Project Path="GbxRemote.Net/src/GbxRemote.Net/GbxRemote.Net.csproj" />
+  </Folder>
+  <Folder Name="/GbxRemote.Net/Examples/">
+    <Project Path="GbxRemote.Net/src/Examples/BasicExample/BasicExample.csproj" />
+    <Project Path="GbxRemote.Net/src/Examples/CallbackExample/CallbackExample.csproj" />
+    <Project Path="GbxRemote.Net/src/Examples/Examples.Common/Examples.Common.csproj" />
+    <Project Path="GbxRemote.Net/src/Examples/ModeScriptExample/ModeScriptExample.csproj" />
+    <Project Path="GbxRemote.Net/src/Examples/MulticallExample/MulticallExample.csproj" />
+  </Folder>
+  <Folder Name="/ManiaTemplates/">
+    <Project Path="ManiaTemplates/src/ManiaTemplates/ManiaTemplates.csproj" />
+    <Project Path="ManiaTemplates/tests/ManiaTemplates.Host/ManiaTemplates.Host.csproj" />
+    <Project Path="ManiaTemplates/tests/ManiaTemplates.Tests/ManiaTemplates.Tests.csproj" />
+  </Folder>
+  <Folder Name="/slnsync/">
+    <Project Path="slnsync/slnsync.csproj" />
+  </Folder>
+</Solution>

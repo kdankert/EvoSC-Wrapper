@@ -1,0 +1,27 @@
+<configuration>
+    <SolutionPath>EvoSC-Wrapper.slnx</SolutionPath>
+    <ProjectPaths>
+        <Path>slnsync/slnsync.slnx</Path>
+        <Folder>slnsync</Folder>
+        <Remote>git@github.com:kdankert/slnsync.git</Remote>
+        <Branch>main</Branch>
+    </ProjectPaths>
+    <ProjectPaths>
+        <Path>EvoSC-next/EvoSC-next.slnx</Path>
+        <Folder>EvoSC-next</Folder>
+        <Remote>git@github.com:EvoEsports/EvoSC-next.git</Remote>
+        <Branch>main</Branch>
+    </ProjectPaths>
+    <ProjectPaths>
+        <Path>ManiaTemplates/ManiaTemplates.slnx</Path>
+        <Folder>ManiaTemplates</Folder>
+        <Remote>git@github.com:EvoEsports/ManiaTemplates.git</Remote>
+        <Branch>evosc-next</Branch>
+    </ProjectPaths>
+    <ProjectPaths>
+        <Path>GbxRemote.Net/src/GbxRemote.Net.slnx</Path>
+        <Folder>GbxRemote.Net</Folder>
+        <Remote>git@github.com:EvoEsports/GbxRemote.Net.git</Remote>
+        <Branch>evosc-next</Branch>
+    </ProjectPaths>
+</configuration>
