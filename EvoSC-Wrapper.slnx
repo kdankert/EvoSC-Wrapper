@@ -1,5 +1,12 @@
 <Solution>
   <Folder Name="/EvoSC-next/" />
+  <Folder Name="/EvoSC-next/src/" />
+  <Folder Name="/EvoSC-next/src/Core/">
+    <Project Path="EvoSC-next/src/Core/EvoSC.Abstractions/EvoSC.Abstractions.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/tests/">
+    <Project Path="EvoSC-next/tests/EvoSC.Abstractions.Tests/EvoSC.Abstractions.Tests.csproj" />
+  </Folder>
   <Folder Name="/GbxRemote.Net/">
     <Project Path="GbxRemote.Net/src/GbxRemote.Net.Tests/GbxRemote.Net.Tests.csproj" />
     <Project Path="GbxRemote.Net/src/GbxRemote.Net/GbxRemote.Net.csproj" />

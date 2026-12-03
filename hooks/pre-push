@@ -1,0 +1,38 @@
+#!/usr/bin/env bash
+# Refuses to push commits whose project files contain local-mode references:
+# a ProjectReference that points outside its own repository, or a committed EvoSC.Local.props.
+# Local project references belong to the workspace only (EvoSC.Local.props), never to committed files.
+#
+# Install per repository:  git -C <repo> config core.hooksPath ../hooks
+set -euo pipefail
+
+zero=0000000000000000000000000000000000000000
+status=0
+
+while read -r _local_ref local_sha _remote_ref _remote_sha; do
+  [ "$local_sha" = "$zero" ] && continue   # branch deletion
+
+  if git ls-tree -r --name-only "$local_sha" | grep -qE '(^|/)EvoSC\.Local\.props$'; then
+    echo "pre-push: EvoSC.Local.props is committed in $local_sha; it must stay in the workspace." >&2
+    status=1
+  fi
+
+  while IFS= read -r file; do
+    dir=$(dirname "$file")
+    if [ "$dir" = "." ]; then depth=0; else depth=$(awk -F/ '{print NF}' <<<"$dir"); fi
+    while IFS= read -r include; do
+      path=${include//\\//}
+      ups=0
+      while [[ "$path" == ../* ]]; do ups=$((ups + 1)); path=${path#../}; done
+      if [ "$ups" -gt "$depth" ]; then
+        echo "pre-push: $file references a project outside the repository: $include" >&2
+        status=1
+      fi
+    done < <(git show "$local_sha:$file" | grep -oE 'ProjectReference[^>]*Include="[^"]+"' | sed -E 's/.*Include="([^"]+)"/\1/' || true)
+  done < <(git ls-tree -r --name-only "$local_sha" | grep -E '\.(csproj|props|targets)$' || true)
+done
+
+if [ "$status" -ne 0 ]; then
+  echo "pre-push: push refused. Remove the local references (use the workspace's EvoSC.Local.props instead)." >&2
+fi
+exit $status

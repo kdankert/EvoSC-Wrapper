@@ -1,0 +1,46 @@
+<Project>
+  <!--
+    Local mode for the EvoSC workspace.
+
+    EvoSC-next (and any other sibling repository) imports this file from its Directory.Build.targets when it
+    exists one folder above the repository. For every PackageReference whose id is listed below, the package is
+    replaced by a ProjectReference to the sibling project, so changes in ManiaTemplates or GbxRemote.Net are
+    picked up without packing or publishing.
+
+    Switch it off for one build:  dotnet build -p:EvoSCLocal=false
+    CI refuses to build while this file exists next to the repository.
+  -->
+
+  <PropertyGroup>
+    <EvoSCWorkspaceRoot>$([MSBuild]::EnsureTrailingSlash('$(MSBuildThisFileDirectory)'))</EvoSCWorkspaceRoot>
+  </PropertyGroup>
+
+  <!-- Package id -> local project. Add an entry when a sibling project is consumed as a package. -->
+  <ItemGroup Condition="'$(EvoSCLocal)' != 'false'">
+    <EvoSCLocalProject Include="GbxRemote.Net"
+                       ProjectPath="$(EvoSCWorkspaceRoot)GbxRemote.Net/src/GbxRemote.Net/GbxRemote.Net.csproj" />
+    <EvoSCLocalProject Include="ManiaTemplates"
+                       ProjectPath="$(EvoSCWorkspaceRoot)ManiaTemplates/src/ManiaTemplates/ManiaTemplates.csproj" />
+  </ItemGroup>
+
+  <!-- Intersect the mapping with this project's PackageReference items. -->
+  <ItemGroup Condition="'@(EvoSCLocalProject)' != ''">
+    <_EvoSCLocalUnused Include="@(EvoSCLocalProject)" />
+    <_EvoSCLocalUnused Remove="@(PackageReference)" />
+    <_EvoSCLocalUsed Include="@(EvoSCLocalProject)" />
+    <_EvoSCLocalUsed Remove="@(_EvoSCLocalUnused)" />
+  </ItemGroup>
+
+  <!-- Swap the packages that are mapped for project references. -->
+  <ItemGroup Condition="'@(_EvoSCLocalUsed)' != ''">
+    <PackageReference Remove="@(_EvoSCLocalUsed)" />
+    <ProjectReference Include="@(_EvoSCLocalUsed->'%(ProjectPath)')" />
+  </ItemGroup>
+
+  <Target Name="EvoSCLocalModeWarning"
+          BeforeTargets="BeforeBuild"
+          Condition="'@(_EvoSCLocalUsed)' != ''">
+    <Warning Code="EVOBLD002"
+             Text="Local project references are active for @(_EvoSCLocalUsed, ', '). Do not use this build to verify what CI does." />
+  </Target>
+</Project>
