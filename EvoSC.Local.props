@@ -40,7 +40,7 @@
   <Target Name="EvoSCLocalModeWarning"
           BeforeTargets="BeforeBuild"
           Condition="'@(_EvoSCLocalUsed)' != ''">
-    <Warning Code="EVOBLD002"
+    <Warning Code="EVOREPO002" HelpLink="https://github.com/EvoEsports/EvoSC-next/blob/main/docs/diagnostics/EVOREPO002.md"
              Text="Local project references are active for @(_EvoSCLocalUsed, ', '). Do not use this build to verify what CI does." />
   </Target>
 </Project>
