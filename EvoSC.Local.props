@@ -19,8 +19,9 @@
   <ItemGroup Condition="'$(EvoSCLocal)' != 'false'">
     <EvoSCLocalProject Include="GbxRemote.Net"
                        ProjectPath="$(EvoSCWorkspaceRoot)GbxRemote.Net/src/GbxRemote.Net/GbxRemote.Net.csproj" />
+    <!-- ManiaTemplates is a package of the runtime and a generator: locally, the runtime project and the generator as an analyzer. -->
     <EvoSCLocalProject Include="ManiaTemplates"
-                       ProjectPath="$(EvoSCWorkspaceRoot)ManiaTemplates/src/ManiaTemplates/ManiaTemplates.csproj" />
+                       ProjectPath="$(EvoSCWorkspaceRoot)ManiaTemplates/src/ManiaTemplates.Runtime/ManiaTemplates.Runtime.csproj" />
   </ItemGroup>
 
   <!-- Intersect the mapping with this project's PackageReference items. -->
@@ -35,6 +36,18 @@
   <ItemGroup Condition="'@(_EvoSCLocalUsed)' != ''">
     <PackageReference Remove="@(_EvoSCLocalUsed)" />
     <ProjectReference Include="@(_EvoSCLocalUsed->'%(ProjectPath)')" />
+  </ItemGroup>
+
+  <!-- What the ManiaTemplates package brings besides the runtime: the generator with what it loads, as analyzers, and what its
+       build/ManiaTemplates.props does: the templates are the generator's input, and the build properties it reads. -->
+  <PropertyGroup>
+    <ProjectDir Condition="'$(ProjectDir)' == ''">$(MSBuildProjectDirectory)/</ProjectDir>
+  </PropertyGroup>
+  <ItemGroup Condition="'@(_EvoSCLocalUsed->WithMetadataValue('Identity', 'ManiaTemplates'))' != ''">
+    <ProjectReference Include="$(EvoSCWorkspaceRoot)ManiaTemplates/src/ManiaTemplates.Generator/ManiaTemplates.Generator.csproj;$(EvoSCWorkspaceRoot)ManiaTemplates/src/ManiaTemplates.CodeGen/ManiaTemplates.CodeGen.csproj;$(EvoSCWorkspaceRoot)ManiaTemplates/src/ManiaTemplates.Language/ManiaTemplates.Language.csproj"
+                      ReferenceOutputAssembly="false" OutputItemType="Analyzer" />
+    <AdditionalFiles Include="**/*.mt;**/*.ms" Exclude="$(BaseIntermediateOutputPath)**;$(BaseOutputPath)**" />
+    <CompilerVisibleProperty Include="ProjectDir;RootNamespace;ManiaTemplatesNamespace;ManiaTemplatesPublic;ManiaTemplatesScriptPrefix;ManiaTemplatesActionAttribute" />
   </ItemGroup>
 
   <Target Name="EvoSCLocalModeWarning"
