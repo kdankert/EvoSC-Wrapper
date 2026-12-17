@@ -44,7 +44,7 @@
     <ProjectDir Condition="'$(ProjectDir)' == ''">$(MSBuildProjectDirectory)/</ProjectDir>
   </PropertyGroup>
   <ItemGroup Condition="'@(_EvoSCLocalUsed->WithMetadataValue('Identity', 'ManiaTemplates'))' != ''">
-    <ProjectReference Include="$(EvoSCWorkspaceRoot)ManiaTemplates/src/ManiaTemplates.Generator/ManiaTemplates.Generator.csproj;$(EvoSCWorkspaceRoot)ManiaTemplates/src/ManiaTemplates.CodeGen/ManiaTemplates.CodeGen.csproj;$(EvoSCWorkspaceRoot)ManiaTemplates/src/ManiaTemplates.Language/ManiaTemplates.Language.csproj"
+    <ProjectReference Include="$(EvoSCWorkspaceRoot)ManiaTemplates/src/ManiaTemplates.Generator/ManiaTemplates.Generator.csproj;$(EvoSCWorkspaceRoot)ManiaTemplates/src/ManiaTemplates.Language/ManiaTemplates.Language.csproj"
                       ReferenceOutputAssembly="false" OutputItemType="Analyzer" />
     <AdditionalFiles Include="**/*.mt;**/*.ms" Exclude="$(BaseIntermediateOutputPath)**;$(BaseOutputPath)**" />
     <CompilerVisibleProperty Include="ProjectDir;RootNamespace;ManiaTemplatesNamespace;ManiaTemplatesPublic;ManiaTemplatesScriptPrefix;ManiaTemplatesActionAttribute" />

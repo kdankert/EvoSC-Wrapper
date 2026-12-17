@@ -1,14 +1,146 @@
 <Solution>
   <Folder Name="/EvoSC-next/" />
+  <Folder Name="/EvoSC-next/samples/">
+    <Project Path="EvoSC-next/samples/Greeter/Example.Greeter.Abstractions/Example.Greeter.Abstractions.csproj" />
+    <Project Path="EvoSC-next/samples/Greeter/Example.GreeterPlugin/Example.GreeterPlugin.csproj" />
+    <Project Path="EvoSC-next/samples/HelloWorld/HelloWorld.csproj" />
+    <Project Path="EvoSC-next/samples/Notes/Example.Notes.csproj" />
+  </Folder>
   <Folder Name="/EvoSC-next/src/" />
   <Folder Name="/EvoSC-next/src/Core/">
     <Project Path="EvoSC-next/src/Core/EvoSC.Abstractions/EvoSC.Abstractions.csproj" />
+    <Project Path="EvoSC-next/src/Core/EvoSC.Host/EvoSC.Host.csproj" />
+    <Project Path="EvoSC-next/src/Core/EvoSC.Runtime/EvoSC.Runtime.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/src/Plugins/" />
+  <Folder Name="/EvoSC-next/src/Plugins/Arguments/">
+    <Project Path="EvoSC-next/src/Plugins/Arguments/EvoSC.Arguments.Abstractions/EvoSC.Arguments.Abstractions.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/src/Plugins/Chat/">
+    <Project Path="EvoSC-next/src/Plugins/Chat/EvoSC.Chat.Abstractions/EvoSC.Chat.Abstractions.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Chat/EvoSC.Chat/EvoSC.Chat.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/src/Plugins/Commands/">
+    <Project Path="EvoSC-next/src/Plugins/Commands/EvoSC.Commands.Abstractions/EvoSC.Commands.Abstractions.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Commands/EvoSC.Commands.Generator/EvoSC.Commands.Generator.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Commands/EvoSC.Commands/EvoSC.Commands.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/src/Plugins/Debug/">
+    <Project Path="EvoSC-next/src/Plugins/Debug/EvoSC.Debug/EvoSC.Debug.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/src/Plugins/Formatting/">
+    <Project Path="EvoSC-next/src/Plugins/Formatting/EvoSC.Formatting.Abstractions/EvoSC.Formatting.Abstractions.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Formatting/EvoSC.Formatting/EvoSC.Formatting.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/src/Plugins/Groups/">
+    <Project Path="EvoSC-next/src/Plugins/Groups/EvoSC.Groups.Abstractions/EvoSC.Groups.Abstractions.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Groups/EvoSC.Groups.Database/EvoSC.Groups.Database.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Groups/EvoSC.Groups.Display/EvoSC.Groups.Display.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Groups/EvoSC.Groups/EvoSC.Groups.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/src/Plugins/Permissions/">
+    <Project Path="EvoSC-next/src/Plugins/Permissions/EvoSC.Permissions.Abstractions/EvoSC.Permissions.Abstractions.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Permissions/EvoSC.Permissions.Database/EvoSC.Permissions.Database.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Permissions/EvoSC.Permissions.Generator/EvoSC.Permissions.Generator.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Permissions/EvoSC.Permissions/EvoSC.Permissions.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/src/Plugins/Persistence/">
+    <Project Path="EvoSC-next/src/Plugins/Persistence/EvoSC.Persistence.Abstractions/EvoSC.Persistence.Abstractions.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Persistence/EvoSC.Persistence.Generator/EvoSC.Persistence.Generator.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Persistence/EvoSC.Persistence.Postgres/EvoSC.Persistence.Postgres.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/src/Plugins/Players/">
+    <Project Path="EvoSC-next/src/Plugins/Players/EvoSC.Players.Abstractions/EvoSC.Players.Abstractions.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Players/EvoSC.Players.Database/EvoSC.Players.Database.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Players/EvoSC.Players/EvoSC.Players.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/src/Plugins/PluginManager/">
+    <Project Path="EvoSC-next/src/Plugins/PluginManager/EvoSC.PluginManager/EvoSC.PluginManager.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/src/Plugins/Trackmania/">
+    <Project Path="EvoSC-next/src/Plugins/Trackmania/EvoSC.Trackmania.Abstractions/EvoSC.Trackmania.Abstractions.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Trackmania/EvoSC.Trackmania/EvoSC.Trackmania.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/src/Plugins/Ui/">
+    <Project Path="EvoSC-next/src/Plugins/Ui/EvoSC.Ui.Abstractions/EvoSC.Ui.Abstractions.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Ui/EvoSC.Ui.Generator/EvoSC.Ui.Generator.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Ui/EvoSC.Ui/EvoSC.Ui.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/src/Plugins/Web/">
+    <Project Path="EvoSC-next/src/Plugins/Web/EvoSC.Web.Abstractions/EvoSC.Web.Abstractions.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Web/EvoSC.Web.Identity.Abstractions/EvoSC.Web.Identity.Abstractions.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Web/EvoSC.Web.Identity/EvoSC.Web.Identity.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Web/EvoSC.Web.Login.Chat/EvoSC.Web.Login.Chat.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Web/EvoSC.Web.Login.Trackmania/EvoSC.Web.Login.Trackmania.csproj" />
+    <Project Path="EvoSC-next/src/Plugins/Web/EvoSC.Web/EvoSC.Web.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/src/Sdk/">
+    <Project Path="EvoSC-next/src/Sdk/EvoSC.Sdk.Generators/EvoSC.Sdk.Generators.csproj" />
+    <Project Path="EvoSC-next/src/Sdk/EvoSC.Sdk.Tasks/EvoSC.Sdk.Tasks.csproj" />
   </Folder>
   <Folder Name="/EvoSC-next/tests/">
     <Project Path="EvoSC-next/tests/EvoSC.Abstractions.Tests/EvoSC.Abstractions.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Arguments.Tests/EvoSC.Arguments.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Chat.Tests/EvoSC.Chat.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Commands.Tests/EvoSC.Commands.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Debug.Tests/EvoSC.Debug.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Formatting.Tests/EvoSC.Formatting.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Groups.Database.Tests/EvoSC.Groups.Database.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Groups.Display.Tests/EvoSC.Groups.Display.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Groups.Tests/EvoSC.Groups.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Host.Tests/EvoSC.Host.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Integration.Tests/EvoSC.Integration.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Permissions.Database.Tests/EvoSC.Permissions.Database.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Permissions.Tests/EvoSC.Permissions.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Persistence.Tests/EvoSC.Persistence.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Players.Database.Tests/EvoSC.Players.Database.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Players.Tests/EvoSC.Players.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Runtime.Tests/EvoSC.Runtime.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Sdk.Generators.Tests/EvoSC.Sdk.Generators.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Sdk.Tasks.Tests/EvoSC.Sdk.Tasks.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Trackmania.Tests/EvoSC.Trackmania.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Ui.Components.Tests/EvoSC.Ui.Components.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Ui.Tests/EvoSC.Ui.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Web.Login.Chat.Tests/EvoSC.Web.Login.Chat.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/EvoSC.Web.Tests/EvoSC.Web.Tests.csproj" />
+    <Project Path="EvoSC-next/tests/Example.Notes.Tests/Example.Notes.Tests.csproj" />
+  </Folder>
+  <Folder Name="/EvoSC-next/tests/TestPlugins/">
+    <Project Path="EvoSC-next/tests/TestPlugins/Basic.V2/Basic.V2.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Basic/Basic.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Bridge.Abstractions/Bridge.Abstractions.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Bridge.Consumer/Bridge.Consumer.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Chain.Abstractions/Chain.Abstractions.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Common.Abstractions.Older/Common.Abstractions.Older.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Common.Abstractions/Common.Abstractions.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Common.Consumer/Common.Consumer.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Common.Provider/Common.Provider.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Data.Consumer/Data.Consumer.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Editable/Editable.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Events.Abstractions/Events.Abstractions.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Events.Publisher/Events.Publisher.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Events.Subscriber/Events.Subscriber.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Extensions.Abstractions/Extensions.Abstractions.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Extensions.Consumer/Extensions.Consumer.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Extensions.Host/Extensions.Host.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Localized/Localized.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Optional.Consumer/Optional.Consumer.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Select.ProviderA/Select.ProviderA.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Select.ProviderB/Select.ProviderB.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/SlowStop/SlowStop.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Swap.Abstractions.V2/Swap.Abstractions.V2.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Swap.Abstractions/Swap.Abstractions.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Swap.Consumer/Swap.Consumer.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Swap.Provider.V1/Swap.Provider.V1.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Swap.Provider.V2/Swap.Provider.V2.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Trackmania.Fake/Trackmania.Fake.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Ui.Consumer/Ui.Consumer.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Web.App/Web.App.csproj" />
+    <Project Path="EvoSC-next/tests/TestPlugins/Web.Login/Web.Login.csproj" />
   </Folder>
   <Folder Name="/GbxRemote.Net/">
     <Project Path="GbxRemote.Net/src/GbxRemote.Net.Tests/GbxRemote.Net.Tests.csproj" />
+    <Project Path="GbxRemote.Net/src/GbxRemote.Net.UnloadProbe/GbxRemote.Net.UnloadProbe.csproj" />
     <Project Path="GbxRemote.Net/src/GbxRemote.Net/GbxRemote.Net.csproj" />
   </Folder>
   <Folder Name="/GbxRemote.Net/Examples/">
@@ -18,10 +150,22 @@
     <Project Path="GbxRemote.Net/src/Examples/ModeScriptExample/ModeScriptExample.csproj" />
     <Project Path="GbxRemote.Net/src/Examples/MulticallExample/MulticallExample.csproj" />
   </Folder>
-  <Folder Name="/ManiaTemplates/">
+  <Folder Name="/ManiaTemplates/" />
+  <Folder Name="/ManiaTemplates/samples/">
+    <Project Path="ManiaTemplates/samples/Hello/Hello.csproj" />
+  </Folder>
+  <Folder Name="/ManiaTemplates/src/">
+    <Project Path="ManiaTemplates/src/ManiaTemplates.Compiler/ManiaTemplates.Compiler.csproj" />
+    <Project Path="ManiaTemplates/src/ManiaTemplates.Generator/ManiaTemplates.Generator.csproj" />
+    <Project Path="ManiaTemplates/src/ManiaTemplates.Language/ManiaTemplates.Language.csproj" />
+    <Project Path="ManiaTemplates/src/ManiaTemplates.Runtime/ManiaTemplates.Runtime.csproj" />
     <Project Path="ManiaTemplates/src/ManiaTemplates/ManiaTemplates.csproj" />
-    <Project Path="ManiaTemplates/tests/ManiaTemplates.Host/ManiaTemplates.Host.csproj" />
-    <Project Path="ManiaTemplates/tests/ManiaTemplates.Tests/ManiaTemplates.Tests.csproj" />
+  </Folder>
+  <Folder Name="/ManiaTemplates/tests/">
+    <Project Path="ManiaTemplates/tests/ManiaTemplates.Compiler.Tests/ManiaTemplates.Compiler.Tests.csproj" />
+    <Project Path="ManiaTemplates/tests/ManiaTemplates.Generator.Tests/ManiaTemplates.Generator.Tests.csproj" />
+    <Project Path="ManiaTemplates/tests/ManiaTemplates.Language.Tests/ManiaTemplates.Language.Tests.csproj" />
+    <Project Path="ManiaTemplates/tests/ManiaTemplates.Runtime.Tests/ManiaTemplates.Runtime.Tests.csproj" />
   </Folder>
   <Folder Name="/slnsync/">
     <Project Path="slnsync/slnsync.csproj" />
